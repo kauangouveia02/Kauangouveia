@@ -1,4 +1,4 @@
-<h2 align="left">Hi 👋! My name is kauan gouveia ..., from ....</h2>
+<h2 align="left"> kauan gouveia
 
 ###
 
